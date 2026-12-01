@@ -1,6 +1,6 @@
 # poteto-skill
 
-A Claude Code / claude.ai port of [pstack](https://github.com/cursor/plugins/tree/main/pstack) (MIT, Lauren Tan), pinned from cursor/plugins@ae5650f.
+A Claude Code / claude.ai port of [pstack](https://github.com/cursor/plugins/tree/main/pstack) (MIT, Lauren Tan), pinned from cursor/plugins@43fc4fd.
 
 ## Install in Claude Code (all projects)
 
