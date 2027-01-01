@@ -28,6 +28,8 @@ subs=[
  (r"In Claude Code, run `/plugin marketplace add cursor/plugins`, then `/plugin install pstack@cursor-plugins`\. Claude Code prefixes plugin commands, so each command in this guide takes a `pstack:` prefix there, such as `/pstack:setup-pstack`, which writes its model rule to `~/\.claude/rules/pstack-models\.md`\. The \[Claude Code adapter\]\(\.\./harness/claude-code\.md\) covers the other differences\.",
   "This build is ported to Claude Code; install it from the `poteto-skill` marketplace (see the README). Claude Code prefixes plugin commands, so each command in this guide takes a `pstack:` prefix, such as `/pstack:setup-pstack`, which writes its model rule to `~/.claude/rules/pstack-models.md`. Upstream's own Claude Code build (`/plugin marketplace add cursor/plugins`) ships a [run-time adapter](https://github.com/cursor/plugins/blob/main/pstack/docs/harness/claude-code.md) instead."),
  (r'``general-purpose``', '`general-purpose`'),
+ # upstream 0.15.51 (6806285): the new no-prose skill (and its guide section) lists project rule dirs as `.cursor/rules/**`.
+ (r'`\.cursor/rules/\*\*`', '`.claude/rules/**`'),
  (r'\b([Tt]he|a) the review bot', r'\1 review bot'),
  # README: drop upstream's own "in claude code" install block (rewrite.py adds this port's) and keep one pointer to it.
  (r"(?s)in claude code:\n\n```bash\n/plugin marketplace add cursor/plugins\n/plugin install pstack@cursor-plugins\n```\n\n.*?ci fails while the generated copy is out of date\.\n\n",
